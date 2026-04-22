@@ -1,0 +1,24 @@
+
+ ---- CALCULO DEL 07/01/2026 00:09 ---- 
+Superficie: 120.0 m2
+• Ladrillos: 1800 un.
+• Cemento: 300.0 kg
+• Arena: 2.4 m³
+• Pintura: 14.4 lts.
+------------------------------
+
+ ---- CALCULO DEL 07/01/2026 00:10 ---- 
+Superficie: 150.0 m2
+• Ladrillos: 2250 un.
+• Cemento: 375.0 kg
+• Arena: 3.0 m³
+• Pintura: 18.0 lts.
+------------------------------
+
+ ---- CALCULO DEL 07/01/2026 13:37 ---- 
+Superficie: 270.0 m2
+• Ladrillos: 4050 un.
+• Cemento: 675.0 kg
+• Arena: 5.4 m³
+• Pintura: 32.4 lts.
+------------------------------

@@ -1,0 +1,14 @@
+Cómo instalarla:
+
+Descargá el archivo ZIP en tu computadora.
+Hacé clic derecho y elegí 'Extraer todo'.
+Abrí la carpeta y hacé doble clic en Calculadora_Materiales.exe.
+
+Nota importante de seguridad: Como es un programa que programé yo especialmente para vos, Windows te va a mostrar un cartel azul de advertencia. Solo tenés que hacer clic en 'Más información' y después en el botón 'Ejecutar de todas formas'.
+
+Tips de uso:
+Usá siempre punto (.) para los decimales (ejemplo: 3.5).
+
+Cada vez que hagas un cálculo, se te va a guardar automáticamente un archivo llamado presupuesto.txt con todos los datos... en esa misma carpeta para que lo puedas copiar y pegar donde necesites.
+
+¡Espero te sirva mucho para una obra!

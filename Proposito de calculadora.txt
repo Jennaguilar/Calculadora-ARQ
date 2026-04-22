@@ -1,0 +1,33 @@
+PROYECTO: CALCULADORA DE MATERIALES
+
+OBJETIVO:
+Optimizar el proceso de cómputo métrico para obras de arquitectura, 
+reduciendo el error humano y automatizando cálculos repetitivos.
+
+BASE TÉCNICA:
+El programa utiliza coeficientes estándar de construcción para muros 
+de ladrillo cerámico (18x18x33):
+- Ladrillos: 15 unidades por m2.
+- Cemento: 2.5 kg por m2.
+- Arena: 0.02 m3 por m2.
+- Pintura: 0.12 litros por m2 (rendimiento base).
+
+LÓGICA DE PROGRAMACIÓN:
+- Redondeo de Obra: Se utiliza la función 'math.ceil' para ladrillos, 
+  asegurando que el resultado siempre se redondee al entero superior 
+  (si la cuenta da 10.5, el programa indica 11).
+- Manejo de Excepciones: El sistema está protegido contra ingresos 
+  de datos inválidos (letras o símbolos), evitando cierres inesperados.
+- Tipado Dinámico: Desarrollado en Python para permitir una fácil 
+  actualización de los coeficientes técnicos en el futuro.
+
+
+
+
+
+=============================================
+
+Desarrollado por: Jenndev
+Para: Arquitectura
+
+=============================================

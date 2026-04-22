@@ -1,0 +1,24 @@
+Seguí estos pasos para usar tu calculadora:
+
+1. INICIO:
+   - Si tenés el archivo .exe: Hacé doble clic en "calculadora_arq.exe".
+   - Si usás el código: Abrí la terminal y escribí "python calculadora_arq.py".
+
+2. INGRESO DE DATOS:
+   - El programa te pedirá el LARGO de la pared en metros.
+   - Luego te pedirá el ALTO de la pared en metros.
+   - IMPORTANTE: Para decimales, usá PUNTO (.), no coma. 
+     Ejemplo: 3.50 (Correcto) | 3,50 (Incorrecto).
+
+3. LECTURA DE RESULTADOS:
+   - El programa calculará automáticamente los m2 totales.
+   - Verás el listado de materiales necesarios con el redondeo 
+     de seguridad ya aplicado.
+
+4. CONTINUAR O SALIR:
+   - Al terminar, el programa te preguntará: "¿Calcular otra pared? (s/n)".
+   - Escribí 's' para hacer un nuevo cálculo.
+   - Escribí 'n' o cualquier otra letra para cerrar el programa de forma segura.
+
+NOTA: Los valores son estimativos para muros estándar. Siempre 
+verificar según el tipo de bloque o mezcla específica a usar.

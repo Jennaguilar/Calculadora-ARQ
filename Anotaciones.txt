@@ -1,0 +1,2 @@
+Calculadora de Materiales. 
+Su objetivo es transformar medidas de obra (largo y alto de una pared) en cantidades reales de materiales (ladrillos, cemento, etc.)
